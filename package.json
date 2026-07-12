@@ -1,0 +1,12 @@
+{
+  "name": "test-web-app",
+  "version": "1.0.0",
+  "description": "A simple Electron web app example",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^36.0.0"
+  }
+}
